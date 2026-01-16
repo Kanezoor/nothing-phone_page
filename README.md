@@ -3,7 +3,7 @@
 ![Project Preview](./Preview.png)
 
 ## 🔗 Live Demo
-### [👉 Click here to view the deployed website](https://kanezoor.github.io/layout_landing-page/)
+### [👉 Click here to view the deployed website](https://kanezoor.github.io/nothing-phone_page/)
 
 ## 📝 Description
 A fully responsive product landing page inspired by the unique industrial design aesthetic of the "Nothing Phone."
@@ -27,7 +27,7 @@ This project was built to master **Semantic HTML5** and **Modern CSS Layouts**. 
 This project uses a Gulp-based build system for development.
 
 1. Clone the repository:
-   git clone https://github.com/Kanezoor/YOUR-NEW-REPO-NAME.git
+   git clone https://github.com/Kanezoor/nothing-phone_page.git
 
 2. Navigate to the project folder:
    cd YOUR-PROJECT-FOLDER
