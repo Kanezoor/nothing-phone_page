@@ -1,0 +1,24 @@
+@use '../utilis/mixins.scss' as *;
+@use '../utilis/variables.scss' as *;
+
+.recommended {
+  margin-bottom: 96px;
+
+  &__product {
+    grid-column: 1 / -1;
+
+    @include on-tablet {
+      grid-column: 1 / -1;
+    }
+
+    @include on-desktop {
+      grid-column: span 4;
+    }
+  }
+
+  &__products {
+    @include page-grid(40px);
+
+    grid-template-columns: repeat(var(--columns), 1fr);
+  }
+}
